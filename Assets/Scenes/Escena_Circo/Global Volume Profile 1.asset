@@ -156,7 +156,7 @@ MonoBehaviour:
     m_Value: 17
   colorFilter:
     m_OverrideState: 1
-    m_Value: {r: 0.40000004, g: 0.48969454, b: 0.7058824, a: 1}
+    m_Value: {r: 0.754717, g: 0.5965715, b: 0.4022784, a: 1}
   hueShift:
     m_OverrideState: 1
     m_Value: 0
